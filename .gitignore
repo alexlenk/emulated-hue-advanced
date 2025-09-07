@@ -18,6 +18,8 @@ Thumbs.db
 
 # IDE files
 .vscode/
+!.vscode/tasks.json
+!.vscode/settings.json
 .idea/
 *.swp
 *.swo
@@ -72,3 +74,21 @@ out/
 # Temporary folders
 tmp/
 temp/
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.tox/
+
+# Home Assistant development
+/config/
+home-assistant.log*
