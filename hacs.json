@@ -1,0 +1,7 @@
+{
+  "name": "Emulated Hue Advanced",
+  "country": ["US", "CA", "GB", "AU", "DE", "FR", "NL", "SE", "NO", "DK", "FI"],
+  "render_readme": true,
+  "domains": ["emulated_hue_advanced"],
+  "iot_class": "Local Push"
+}
