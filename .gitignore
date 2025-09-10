@@ -92,3 +92,6 @@ htmlcov/
 # Home Assistant development
 /config/
 home-assistant.log*
+
+# Development scripts (contain sensitive info like IP addresses)
+scripts/
